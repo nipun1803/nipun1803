@@ -1,9 +1,6 @@
-# Hi, I'm Nipun Patlori 👋
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=28&duration=3000&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=CSE-AI+%2724+Undergrad;MERN+Stack+Developer;Open+Source+Enthusiast;Problem+Solver+%26+Innovator;Building+the+Future+with+AI)](https://git.io/typing-svg)
-
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nipun1803&label=Profile%20views&color=0e75b6&style=flat" alt="nipun1803" />
+  <h1>Hi, I'm Nipun Patlori</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=BTech+CSE-AI+%2728;Full-Stack+MERN+Developer;Building+with+React%2C+Node.js+%26+Python" alt="Typing SVG" />
 </div>
 
 ## 👨‍💻 About Me
