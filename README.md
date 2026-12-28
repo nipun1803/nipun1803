@@ -21,7 +21,7 @@ me = NipunPatlori()
 me.say_hi()
 ```
 
-- 🎓 **First-year BTech** student specializing in Computer Science & AI
+- 🎓 **Third-year BTech** student specializing in Computer Science & AI
 - 💡 Passionate about **innovation, problem-solving, and creating impactful solutions**
 - 🌐 **MERN Stack Developer** crafting beautiful, responsive, and user-centric web experiences
 - 📊 Currently mastering **Data Structures & Algorithms** to sharpen my competitive edge
